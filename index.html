@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oddseed Games</title>
+<meta name="description" content="An independent games studio. Odd premises, seeded runs. Now making Mythworn, a narrative roguelike deckbuilder.">
+<meta name="theme-color" content="#16141c">
+<link rel="canonical" href="https://oddseedgames.com/">
+<link rel="preload" href="assets/fonts/fraunces-sub.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon_512.png">
+<link rel="apple-touch-icon" href="assets/favicon_180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oddseed Games">
+<meta property="og:title" content="Oddseed Games">
+<meta property="og:description" content="An independent games studio. Odd premises, seeded runs. Now making Mythworn, a narrative roguelike deckbuilder.">
+<meta property="og:url" content="https://oddseedgames.com/">
+<meta property="og:image" content="https://oddseedgames.com/assets/og_image_1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Oddseed Games mark: a seed, red on one side and blue on the other, beside the studio's name.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  @font-face {
+    font-family: "Fraunces";
+    src: url("assets/fonts/fraunces-sub.woff2") format("woff2");
+    font-weight: 300 700;
+    font-display: swap;
+  }
+  :root {
+    color-scheme: dark;
+    --ground: #16141c;
+    --panel: #1e1b27;
+    --ink: #eeeaf4;
+    --muted: #a9a3b8;
+    --purple: #8e4dd6;
+    --link: #b89af0;
+    --line: rgba(238, 234, 244, 0.12);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--ground);
+    color: var(--ink);
+    font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--link); text-decoration: underline 1px rgba(184, 154, 240, 0.6); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--link); }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+  main { max-width: 60rem; margin: 0 auto; padding: 56px 16px 0; }
+  header { text-align: center; }
+  header h1 { margin: 0; line-height: 0; }
+  header h1 img { width: min(78vw, 440px); height: auto; }
+  .line {
+    max-width: 32rem;
+    margin: 1.75rem auto 0;
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(1.2rem, 2.6vw, 1.45rem);
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+  .rule { width: 48px; height: 2px; background: var(--purple); border: 0; margin: 2.25rem auto 0; }
+  section { margin-top: 4.25rem; }
+  h2 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(1.5rem, 1.1rem + 1.6vw, 1.85rem);
+    line-height: 1.15;
+    margin: 0 0 1.4rem;
+  }
+  h2::after { content: ""; display: block; width: 32px; height: 2px; background: var(--purple); margin-top: 0.7rem; }
+  h3 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(1.3rem, 1.1rem + 1vw, 1.5rem);
+    line-height: 1.2;
+    margin: 0 0 0.5rem;
+  }
+  p { margin: 0 0 0.75rem; }
+  .fine { color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
+  .links { display: flex; flex-wrap: wrap; gap: 0 1.4rem; margin-top: 0.4rem; }
+  .links a, footer a { display: inline-block; padding-block: 10px; }
+  .card {
+    background: var(--panel);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .card img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; }
+  .card .body { padding: 1.1rem 1.25rem 1.3rem; }
+  .featured { display: grid; grid-template-columns: 1fr; align-items: center; border: 1px solid rgba(142, 77, 214, 0.45); }
+  .featured .mark { padding: 1.75rem 1.5rem 0.5rem; text-align: center; }
+  .featured .mark a { display: inline-block; text-decoration: none; }
+  .featured .mark img { width: min(84%, 420px); height: auto; aspect-ratio: auto; display: inline-block; }
+  .featured .body { padding: 0.75rem 1.5rem 1.5rem; }
+  .featured .body p:first-child { font-size: 1.1rem; }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .grid .card { display: flex; flex-direction: column; }
+  .grid .card .body { flex: 1; display: flex; flex-direction: column; }
+  .grid .card .links { margin-top: auto; }
+  .how, .band2 { border-top: 1px solid var(--line); padding-top: 2.5rem; }
+  .tenets { display: grid; grid-template-columns: 1fr; gap: 1.5rem 2.5rem; }
+  .tenets p { max-width: 30rem; margin: 0; }
+  .how strong {
+    display: block;
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.25rem;
+    line-height: 1.25;
+    margin-bottom: 0.3rem;
+    color: var(--ink);
+  }
+  .how p, .who p, .contact p { color: var(--muted); }
+  .who strong { font-weight: 600; color: var(--ink); }
+  .who p, .contact p { max-width: 40rem; }
+  .band2 { margin-top: 4.25rem; display: grid; grid-template-columns: 1fr; gap: 2.5rem; }
+  .band2 section { margin-top: 0; }
+  footer { padding: 0 16px 24px; color: var(--muted); font-size: 0.88rem; }
+  footer .inner {
+    max-width: calc(60rem - 32px);
+    margin: 3.5rem auto 0;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 1.4rem;
+    justify-content: space-between;
+  }
+  footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+  @media (min-width: 760px) {
+    main { padding-top: 72px; }
+    .featured { grid-template-columns: 5fr 6fr; }
+    .featured .mark { padding: 3rem 1.5rem 3rem 2.5rem; }
+    .featured .body { padding: 2.5rem 2.5rem 2.5rem 1rem; }
+    .featured .body p:first-child { font-size: 1.25rem; }
+    .grid { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .tenets { grid-template-columns: 1fr 1fr; }
+    .band2 { grid-template-columns: 1fr 1fr; gap: 2.5rem 3rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1><img src="assets/logo_800w.png" srcset="assets/logo_800w.png 800w, assets/logo_1600w.png 1600w" sizes="(max-width: 563px) 78vw, 440px" width="1600" height="423" alt="Oddseed Games"></h1>
+    <p class="line">An independent games studio. Odd premises, seeded runs.</p>
+    <hr class="rule">
+  </header>
+
+  <section aria-labelledby="now">
+    <h2 id="now">Now making</h2>
+    <div class="card featured">
+      <div class="mark"><a href="https://mythworn.com"><img src="assets/mythworn_line_800w.png" width="800" height="159" alt="Mythworn"></a></div>
+      <div class="body">
+        <p>A narrative roguelike deckbuilder where your Passion, not your morality, decides who you become.</p>
+        <p class="fine">In development. A playable demo is planned for 2027.</p>
+        <p class="links"><a href="https://mythworn.com">mythworn.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="also">
+    <h2 id="also">Also from the studio</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="assets/turing_tables_800w.jpg" width="800" height="420" alt="Turing Tables: the title over a sun with rays, on a dark ground">
+        <div class="body">
+          <h3>Turing Tables</h3>
+          <p>A deckbuilder against a machine that may or may not be thinking: you win energy by catching the imitation, and lose blood when the machine was real. Made for the dev.to June Solstice Game Jam, 2026. Plays free in the browser with a scripted opponent, or against a live language model with your own free key.</p>
+          <p class="fine">The opponent is a model by design, and with a key it picks its moves and speaks its lines live; the game’s own art and writing were made by hand.</p>
+          <p class="links"><a href="https://maliik-b.github.io/turing-tables/">Play</a> <a href="https://dev.to/maliikb/-turing-tables-a-deckbuilder-where-the-opponent-might-actually-be-thinking-2f58">The writeup</a> <a href="https://github.com/Maliik-B/turing-tables">Source</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/whackit_1200x630.jpg" width="1200" height="630" alt="Two Whackit holes seen from above: walls, a flag, and the ball with its aim line">
+        <div class="body">
+          <h3>Whackit</h3>
+          <p>Chaos mini-golf inside a Reddit post: one shared hole a day with one physics twist, a leaderboard and a course editor. Made for Reddit’s Games with a Hook hackathon, 2026.</p>
+          <p class="links"><a href="https://www.reddit.com/r/Whackit/comments/1uxni6d/puttitgolf/">Play on Reddit</a> <a href="https://devpost.com/software/whackit">The writeup</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="how">
+    <h2 id="how">How we work</h2>
+    <div class="tenets">
+    <p><strong>Players first.</strong> A player feels a shortcut long before they can name it, so we do not take one.</p>
+    <p><strong>Players are adults.</strong> Your time and your intelligence are respected.</p>
+    <p><strong>We listen.</strong> What players tell us is acted on, not filed.</p>
+    <p><strong>Made by people.</strong> Our art, writing and audio are made by people, never generated. One deliberate exception, and it says so: Turing Tables’ opponent is a language model, because that is the game.</p>
+    </div>
+  </section>
+
+  <div class="band2">
+  <section class="who" aria-labelledby="who">
+    <h2 id="who">Who</h2>
+    <p><strong>Oddseed Games is Maliik Bryan.</strong> The design, the code and the writing are one person’s work. Art is commissioned from working artists; each is paid and credited by name. <a href="https://github.com/Maliik-B">More on GitHub</a>.</p>
+  </section>
+
+  <section class="contact" aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <p>Press, commissions and anything else: <a href="mailto:hello@oddseedgames.com">hello@oddseedgames.com</a></p>
+  </section>
+  </div>
+</main>
+<footer>
+  <div class="inner">
+    <ul>
+      <li><a href="https://oddseedgames.itch.io">itch.io</a></li>
+      <li><a href="https://www.reddit.com/user/OddseedGames">Reddit</a></li>
+      <li><a href="https://github.com/Maliik-B">GitHub</a></li>
+    </ul>
+    <span>&copy; 2026 Oddseed Games</span>
+  </div>
+</footer>
+</body>
+</html>
